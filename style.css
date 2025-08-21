@@ -1,0 +1,227 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+  color: #f39c12;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #f39c12;
+}
+
+header a:last-child {
+  background: #f1c40f;
+  padding: 8px 15px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  color: #000;
+}
+
+/* Hero Section */
+#homepage {
+    
+    width: 100%;
+    height: 650px;
+    display: flex;
+    justify-content: space-between;
+
+
+
+
+}
+
+
+.hometext {
+
+    padding: 200px;
+
+}
+
+#raja {
+    color: green;
+    font-family: "Fjalla One", sans-serif;
+    font-size: 80px;
+}
+
+
+.homeimage {
+    margin-right: 40px;
+    margin-top: 120px;
+}
+
+
+/* Categories */
+.categories {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.categories h2 {
+  margin-bottom: 40px;
+  font-size: 28px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.category {
+  text-align: center;
+}
+
+.category img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.category h3 {
+  margin-bottom: 5px;
+}
+
+.category p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Featured Restaurants */
+.featured {
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+.featured h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.restaurant {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.restaurant:hover {
+  transform: translateY(-5px);
+}
+
+.restaurant img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.restaurant h3 {
+  padding: 15px;
+  font-size: 18px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-text {
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+  nav ul {
+    display: none; /* simple version: hides menu on mobile */
+}
+}
+#contact{
+    text-align: center;
+    margin: 60px;
+   
+}
+
+
+
+.infologo{
+    display: flex;
+   justify-content: center;
+   gap: 6px;
+   font-size: 30px;
+   
+}
+
+.contactbackground{
+     width: 100%;
+    background-color:rgb(47, 47, 119);
+    height: 200px;
+   
+}
+
+
+
+.CONTACThead{
+    font-size: 60px;
+    font-weight: 800;
+}
+
+
+.copyright{
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 40px;
+}
+
